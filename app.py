@@ -3,10 +3,6 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-# --------------------------------------------------
-# PAGE CONFIGURATION
-# --------------------------------------------------
-
 st.set_page_config(
     page_title="Breast Cancer Tumour Classifier",
     page_icon="🩺",
